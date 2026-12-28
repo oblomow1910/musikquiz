@@ -1,0 +1,32 @@
+# Chronic Nostalgia Quizabend
+
+Ein Musikquiz für den Browser. Ein Bildschirm spielt die Songs, alle raten am eigenen Handy: Jahr, Interpret und Titel. Ohne App, ohne Konto.
+
+## So wird gespielt
+
+1. Die Seite am Laptop oder Fernseher öffnen und auf „Spiel leiten“ klicken.
+2. Die Gäste scannen den QR-Code, geben ihren Namen ein und wünschen sich bis zu zwei Jahre (1960 bis 2025), aus denen Musik kommen soll.
+3. Der Song läuft 30 Sekunden über den großen Bildschirm, alle tippen ihre Antworten ein.
+4. „Auflösen“ klicken, Punkte ansehen, weiter mit „Nächster Song“. Am Ende gibt es eine Rangliste.
+
+Jahr, Interpret und Titel bringen je einen Punkt. Tippfehler sind egal. Wertet das Spiel etwas falsch, tippt die Spielleitung die Antwort in der Auflösung an.
+
+Vor dem Start einstellbar: Anzahl der Songs, Zeit pro Song, Toleranz beim Jahr, Wunschjahre, Jahrzehnte sowie Metal und Punk.
+
+## Veröffentlichen
+
+Das ganze Spiel steckt in `index.html`. Es braucht nur einen Ort für statische Webseiten mit https, zum Beispiel GitHub Pages: **Settings → Pages → Deploy from a branch → `main`, `/ (root)`**. Der QR-Code übernimmt die Adresse automatisch.
+
+## Technik
+
+- **Musik:** 30-Sekunden-Hörproben von Apple, abgespielt auf dem Gerät der Spielleitung. Hier liegen nur Titel, Jahre und Verweise, keine Musikdateien. Die Songs gehören ihren Rechteinhabern.
+- **Verbindung:** Bildschirm und Handys tauschen verschlüsselte Nachrichten über öffentliche MQTT-Server aus. Einen eigenen Server gibt man mit `?broker=wss://adresse/mqtt` an.
+- **Songs:** 326 Titel, direkt in `index.html` in der Liste `SONGS`. Die Jahreszahlen können vereinzelt Fehler enthalten.
+
+Gedacht für private Spieleabende.
+
+## Herkunft und Lizenz
+
+Aufgebaut auf „Chronic Nostalgia: Millennial Trauma Edition“ von Julia Breyer (MIT-Lizenz). Von dort stammen die Gestaltung, 138 Songs und Teile des Codes. Neu sind der Quizablauf, die Anmeldung per Handy, die Punkte und die Wunschjahre.
+
+Alle Lizenztexte, auch die der Schriften und Bibliotheken, stehen in `LIZENZEN.txt`.

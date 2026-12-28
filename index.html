@@ -96,6 +96,7 @@ button{cursor:pointer;touch-action:manipulation}
 .sol .y{font-size:clamp(84px,min(13vw,24vh),230px);line-height:.75;padding-top:.06em}
 .sol .t{font-size:clamp(32px,4vw,72px);line-height:.95;overflow-wrap:anywhere}
 .sol .a{font-size:clamp(26px,2.8vw,50px);line-height:1;color:var(--lcd-mid)}
+.sol .w{font-size:clamp(20px,1.7vw,30px);line-height:1;margin-top:10px}
 .g{width:100%;min-height:40px;padding:4px 10px;text-align:left;background:#f3dcdc;color:var(--no);display:flex;align-items:center;gap:8px;overflow-wrap:anywhere}
 .g::before{content:"";flex:none;width:14px;height:14px;background:currentColor;clip-path:polygon(0 15%,15% 0,50% 35%,85% 0,100% 15%,65% 50%,100% 85%,85% 100%,50% 65%,15% 100%,0 85%,35% 50%)}
 .g[aria-pressed="true"]{background:#d3efdc;color:var(--ok)}
@@ -2595,8 +2596,197 @@ const SONGS = [
 {"y":2012,"a":"Callejon","t":"Kind im Nebel","id":562897873,"p":"https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/3e/14/a13e14e5-cd81-8b29-2005-1846eae230a6/mzaf_2411159036724153149.plus.aac.p.m4a","c":"de","m":1},
 {"y":2013,"a":"Alligatoah","t":"Willst du","id":1684353873,"p":"https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/bf/12/90/bf1290a6-9d84-a854-0015-a17372df44ae/mzaf_14479433487154095514.plus.aac.p.m4a","c":"de","m":1},
 {"y":2013,"a":"Heisskalt","t":"Hallo","id":1808860243,"p":"https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/37/95/6d379579-758e-806d-df4b-0cdb4ceed7c9/mzaf_12073032802481826940.plus.aac.p.m4a","c":"de","m":1},
-{"y":2015,"a":"FJØRT","t":"Anthrazit","id":1050268255,"p":"https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3f/a5/e5/3fa5e502-7e10-7d2b-e4ed-3e112730a3d8/mzaf_12003566687441005579.plus.aac.p.m4a","c":"de","m":1}
+{"y":2015,"a":"FJØRT","t":"Anthrazit","id":1050268255,"p":"https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3f/a5/e5/3fa5e502-7e10-7d2b-e4ed-3e112730a3d8/mzaf_12003566687441005579.plus.aac.p.m4a","c":"de","m":1},
+{"y":1960,"a":"Elvis Presley","t":"It's Now or Never","id":"Elvis Presley|It's Now or Never","c":"de","x":1,"xa":["Elvis"]},
+{"y":1960,"a":"Chubby Checker","t":"The Twist","id":"Chubby Checker|The Twist","c":"de","x":1},
+{"y":1960,"a":"Roy Orbison","t":"Only the Lonely","id":"Roy Orbison|Only the Lonely","c":"de","x":1},
+{"y":1960,"a":"The Drifters","t":"Save the Last Dance for Me","id":"The Drifters|Save the Last Dance for Me","c":"de","x":1},
+{"y":1961,"a":"Ben E. King","t":"Stand by Me","id":"Ben E. King|Stand by Me","c":"de","x":1},
+{"y":1961,"a":"Del Shannon","t":"Runaway","id":"Del Shannon|Runaway","c":"de","x":1},
+{"y":1961,"a":"Elvis Presley","t":"Can't Help Falling in Love","id":"Elvis Presley|Can't Help Falling in Love","c":"de","x":1,"xa":["Elvis"]},
+{"y":1961,"a":"The Tokens","t":"The Lion Sleeps Tonight","id":"The Tokens|The Lion Sleeps Tonight","c":"de","x":1},
+{"y":1961,"a":"Ray Charles","t":"Hit the Road Jack","id":"Ray Charles|Hit the Road Jack","c":"de","x":1},
+{"y":1962,"a":"The Beatles","t":"Love Me Do","id":"The Beatles|Love Me Do","c":"de","x":1},
+{"y":1962,"a":"Little Eva","t":"The Loco-Motion","id":"Little Eva|The Loco-Motion","c":"de","x":1},
+{"y":1962,"a":"The Contours","t":"Do You Love Me","id":"The Contours|Do You Love Me","c":"de","x":1},
+{"y":1962,"a":"Chris Montez","t":"Let's Dance","id":"Chris Montez|Let's Dance","c":"de","x":1},
+{"y":1963,"a":"The Beatles","t":"She Loves You","id":"The Beatles|She Loves You","c":"de","x":1},
+{"y":1963,"a":"Johnny Cash","t":"Ring of Fire","id":"Johnny Cash|Ring of Fire","c":"de","x":1},
+{"y":1963,"a":"The Ronettes","t":"Be My Baby","id":"The Ronettes|Be My Baby","c":"de","x":1},
+{"y":1963,"a":"The Beach Boys","t":"Surfin' U.S.A.","id":"The Beach Boys|Surfin' U.S.A.","c":"de","x":1},
+{"y":1964,"a":"The Kinks","t":"You Really Got Me","id":"The Kinks|You Really Got Me","c":"de","x":1},
+{"y":1964,"a":"The Animals","t":"The House of the Rising Sun","id":"The Animals|The House of the Rising Sun","c":"de","x":1},
+{"y":1964,"a":"Roy Orbison","t":"Oh, Pretty Woman","id":"Roy Orbison|Oh, Pretty Woman","c":"de","x":1},
+{"y":1964,"a":"The Beatles","t":"A Hard Day's Night","id":"The Beatles|A Hard Day's Night","c":"de","x":1},
+{"y":1964,"a":"The Supremes","t":"Baby Love","id":"The Supremes|Baby Love","c":"de","x":1},
+{"y":1965,"a":"The Rolling Stones","t":"(I Can't Get No) Satisfaction","id":"The Rolling Stones|(I Can't Get No) Satisfaction","c":"de","x":1,"xa":["Stones"]},
+{"y":1965,"a":"The Beatles","t":"Help!","id":"The Beatles|Help!","c":"de","x":1},
+{"y":1965,"a":"James Brown","t":"I Got You (I Feel Good)","id":"James Brown|I Got You (I Feel Good)","c":"de","x":1},
+{"y":1965,"a":"Bob Dylan","t":"Like a Rolling Stone","id":"Bob Dylan|Like a Rolling Stone","c":"de","x":1},
+{"y":1966,"a":"The Beach Boys","t":"Good Vibrations","id":"The Beach Boys|Good Vibrations","c":"de","x":1},
+{"y":1966,"a":"The Rolling Stones","t":"Paint It Black","id":"The Rolling Stones|Paint It Black","c":"de","x":1,"xa":["Stones"]},
+{"y":1966,"a":"The Troggs","t":"Wild Thing","id":"The Troggs|Wild Thing","c":"de","x":1},
+{"y":1966,"a":"The Beatles","t":"Yellow Submarine","id":"The Beatles|Yellow Submarine","c":"de","x":1},
+{"y":1966,"a":"The Monkees","t":"I'm a Believer","id":"The Monkees|I'm a Believer","c":"de","x":1},
+{"y":1967,"a":"Aretha Franklin","t":"Respect","id":"Aretha Franklin|Respect","c":"de","x":1},
+{"y":1967,"a":"Procol Harum","t":"A Whiter Shade of Pale","id":"Procol Harum|A Whiter Shade of Pale","c":"de","x":1},
+{"y":1967,"a":"The Beatles","t":"All You Need Is Love","id":"The Beatles|All You Need Is Love","c":"de","x":1},
+{"y":1967,"a":"Van Morrison","t":"Brown Eyed Girl","id":"Van Morrison|Brown Eyed Girl","c":"de","x":1},
+{"y":1967,"a":"The Doors","t":"Light My Fire","id":"The Doors|Light My Fire","c":"de","x":1},
+{"y":1968,"a":"The Beatles","t":"Hey Jude","id":"The Beatles|Hey Jude","c":"de","x":1},
+{"y":1968,"a":"Steppenwolf","t":"Born to Be Wild","id":"Steppenwolf|Born to Be Wild","c":"de","x":1},
+{"y":1968,"a":"Marvin Gaye","t":"I Heard It Through the Grapevine","id":"Marvin Gaye|I Heard It Through the Grapevine","c":"de","x":1},
+{"y":1968,"a":"The Rolling Stones","t":"Jumpin' Jack Flash","id":"The Rolling Stones|Jumpin' Jack Flash","c":"de","x":1,"xa":["Stones"]},
+{"y":1969,"a":"Creedence Clearwater Revival","t":"Bad Moon Rising","id":"Creedence Clearwater Revival|Bad Moon Rising","c":"de","x":1,"xa":["CCR","Creedence"]},
+{"y":1969,"a":"Neil Diamond","t":"Sweet Caroline","id":"Neil Diamond|Sweet Caroline","c":"de","x":1},
+{"y":1969,"a":"David Bowie","t":"Space Oddity","id":"David Bowie|Space Oddity","c":"de","x":1},
+{"y":1969,"a":"Elvis Presley","t":"Suspicious Minds","id":"Elvis Presley|Suspicious Minds","c":"de","x":1,"xa":["Elvis"]},
+{"y":1969,"a":"The Archies","t":"Sugar, Sugar","id":"The Archies|Sugar, Sugar","c":"de","x":1},
+{"y":1970,"a":"Black Sabbath","t":"Paranoid","id":"Black Sabbath|Paranoid","c":"de","x":1},
+{"y":1970,"a":"The Jackson 5","t":"ABC","id":"The Jackson 5|ABC","c":"de","x":1,"xa":["Jackson Five","Michael Jackson"]},
+{"y":1970,"a":"Simon & Garfunkel","t":"Bridge over Troubled Water","id":"Simon & Garfunkel|Bridge over Troubled Water","c":"de","x":1},
+{"y":1970,"a":"Mungo Jerry","t":"In the Summertime","id":"Mungo Jerry|In the Summertime","c":"de","x":1},
+{"y":1970,"a":"The Beatles","t":"Let It Be","id":"The Beatles|Let It Be","c":"de","x":1},
+{"y":1971,"a":"John Lennon","t":"Imagine","id":"John Lennon|Imagine","c":"de","x":1},
+{"y":1971,"a":"T. Rex","t":"Get It On","id":"T. Rex|Get It On","c":"de","x":1},
+{"y":1971,"a":"Bill Withers","t":"Ain't No Sunshine","id":"Bill Withers|Ain't No Sunshine","c":"de","x":1},
+{"y":1971,"a":"John Denver","t":"Take Me Home, Country Roads","id":"John Denver|Take Me Home, Country Roads","c":"de","x":1},
+{"y":1971,"a":"Rod Stewart","t":"Maggie May","id":"Rod Stewart|Maggie May","c":"de","x":1},
+{"y":1972,"a":"Elton John","t":"Rocket Man","id":"Elton John|Rocket Man","c":"de","x":1},
+{"y":1972,"a":"Stevie Wonder","t":"Superstition","id":"Stevie Wonder|Superstition","c":"de","x":1},
+{"y":1972,"a":"Alice Cooper","t":"School's Out","id":"Alice Cooper|School's Out","c":"de","x":1},
+{"y":1972,"a":"Neil Young","t":"Heart of Gold","id":"Neil Young|Heart of Gold","c":"de","x":1},
+{"y":1972,"a":"Lou Reed","t":"Walk on the Wild Side","id":"Lou Reed|Walk on the Wild Side","c":"de","x":1},
+{"y":1973,"a":"The Sweet","t":"The Ballroom Blitz","id":"The Sweet|The Ballroom Blitz","c":"de","x":1,"xa":["Sweet"]},
+{"y":1973,"a":"Suzi Quatro","t":"Can the Can","id":"Suzi Quatro|Can the Can","c":"de","x":1},
+{"y":1973,"a":"The Rolling Stones","t":"Angie","id":"The Rolling Stones|Angie","c":"de","x":1,"xa":["Stones"]},
+{"y":1973,"a":"Dolly Parton","t":"Jolene","id":"Dolly Parton|Jolene","c":"de","x":1},
+{"y":1974,"a":"ABBA","t":"Waterloo","id":"ABBA|Waterloo","c":"de","x":1},
+{"y":1974,"a":"Lynyrd Skynyrd","t":"Sweet Home Alabama","id":"Lynyrd Skynyrd|Sweet Home Alabama","c":"de","x":1},
+{"y":1974,"a":"Carl Douglas","t":"Kung Fu Fighting","id":"Carl Douglas|Kung Fu Fighting","c":"de","x":1},
+{"y":1974,"a":"Udo Jürgens","t":"Griechischer Wein","id":"Udo Jürgens|Griechischer Wein","c":"de","x":1},
+{"y":1974,"a":"The Rubettes","t":"Sugar Baby Love","id":"The Rubettes|Sugar Baby Love","c":"de","x":1},
+{"y":1975,"a":"Queen","t":"Bohemian Rhapsody","id":"Queen|Bohemian Rhapsody","c":"de","x":1},
+{"y":1975,"a":"ABBA","t":"Mamma Mia","id":"ABBA|Mamma Mia","c":"de","x":1},
+{"y":1975,"a":"Bruce Springsteen","t":"Born to Run","id":"Bruce Springsteen|Born to Run","c":"de","x":1},
+{"y":1975,"a":"Hot Chocolate","t":"You Sexy Thing","id":"Hot Chocolate|You Sexy Thing","c":"de","x":1},
+{"y":1976,"a":"ABBA","t":"Dancing Queen","id":"ABBA|Dancing Queen","c":"de","x":1},
+{"y":1976,"a":"Boney M.","t":"Daddy Cool","id":"Boney M.|Daddy Cool","c":"de","x":1},
+{"y":1976,"a":"Ramones","t":"Blitzkrieg Bop","id":"Ramones|Blitzkrieg Bop","c":"de","x":1},
+{"y":1976,"a":"Boston","t":"More Than a Feeling","id":"Boston|More Than a Feeling","c":"de","x":1},
+{"y":1977,"a":"Bee Gees","t":"Stayin' Alive","id":"Bee Gees|Stayin' Alive","c":"de","x":1,"xa":["Beegees"]},
+{"y":1977,"a":"Queen","t":"We Will Rock You","id":"Queen|We Will Rock You","c":"de","x":1},
+{"y":1977,"a":"Donna Summer","t":"I Feel Love","id":"Donna Summer|I Feel Love","c":"de","x":1},
+{"y":1977,"a":"David Bowie","t":"Heroes","id":"David Bowie|Heroes","c":"de","x":1},
+{"y":1977,"a":"Fleetwood Mac","t":"Dreams","id":"Fleetwood Mac|Dreams","c":"de","x":1},
+{"y":1978,"a":"Gloria Gaynor","t":"I Will Survive","id":"Gloria Gaynor|I Will Survive","c":"de","x":1},
+{"y":1978,"a":"Village People","t":"Y.M.C.A.","id":"Village People|Y.M.C.A.","c":"de","x":1},
+{"y":1978,"a":"Boney M.","t":"Rasputin","id":"Boney M.|Rasputin","c":"de","x":1},
+{"y":1978,"a":"Toto","t":"Hold the Line","id":"Toto|Hold the Line","c":"de","x":1},
+{"y":1978,"a":"Kate Bush","t":"Wuthering Heights","id":"Kate Bush|Wuthering Heights","c":"de","x":1},
+{"y":1979,"a":"AC/DC","t":"Highway to Hell","id":"AC/DC|Highway to Hell","c":"de","x":1},
+{"y":1979,"a":"ABBA","t":"Gimme! Gimme! Gimme! (A Man After Midnight)","id":"ABBA|Gimme! Gimme! Gimme! (A Man After Midnight)","c":"de","x":1},
+{"y":1979,"a":"The Buggles","t":"Video Killed the Radio Star","id":"The Buggles|Video Killed the Radio Star","c":"de","x":1},
+{"y":1979,"a":"Michael Jackson","t":"Don't Stop 'Til You Get Enough","id":"Michael Jackson|Don't Stop 'Til You Get Enough","c":"de","x":1},
+{"y":1979,"a":"Dschinghis Khan","t":"Dschinghis Khan","id":"Dschinghis Khan|Dschinghis Khan","c":"de","x":1},
+{"y":1980,"a":"AC/DC","t":"Back in Black","id":"AC/DC|Back in Black","c":"de","x":1},
+{"y":1980,"a":"Queen","t":"Another One Bites the Dust","id":"Queen|Another One Bites the Dust","c":"de","x":1},
+{"y":1980,"a":"Blondie","t":"Call Me","id":"Blondie|Call Me","c":"de","x":1},
+{"y":1980,"a":"Motörhead","t":"Ace of Spades","id":"Motörhead|Ace of Spades","c":"de","x":1},
+{"y":1980,"a":"ABBA","t":"The Winner Takes It All","id":"ABBA|The Winner Takes It All","c":"de","x":1},
+{"y":1981,"a":"Soft Cell","t":"Tainted Love","id":"Soft Cell|Tainted Love","c":"de","x":1},
+{"y":1981,"a":"Journey","t":"Don't Stop Believin'","id":"Journey|Don't Stop Believin'","c":"de","x":1},
+{"y":1981,"a":"Kim Wilde","t":"Kids in America","id":"Kim Wilde|Kids in America","c":"de","x":1},
+{"y":1981,"a":"Phil Collins","t":"In the Air Tonight","id":"Phil Collins|In the Air Tonight","c":"de","x":1},
+{"y":1981,"a":"The Rolling Stones","t":"Start Me Up","id":"The Rolling Stones|Start Me Up","c":"de","x":1,"xa":["Stones"]},
+{"y":1982,"a":"Survivor","t":"Eye of the Tiger","id":"Survivor|Eye of the Tiger","c":"de","x":1},
+{"y":1982,"a":"Toto","t":"Africa","id":"Toto|Africa","c":"de","x":1},
+{"y":1982,"a":"Trio","t":"Da Da Da","id":"Trio|Da Da Da","c":"de","x":1},
+{"y":1982,"a":"Culture Club","t":"Do You Really Want to Hurt Me","id":"Culture Club|Do You Really Want to Hurt Me","c":"de","x":1},
+{"y":1982,"a":"Iron Maiden","t":"Run to the Hills","id":"Iron Maiden|Run to the Hills","c":"de","x":1},
+{"y":1983,"a":"Eurythmics","t":"Sweet Dreams (Are Made of This)","id":"Eurythmics|Sweet Dreams (Are Made of This)","c":"de","x":1},
+{"y":1983,"a":"Cyndi Lauper","t":"Girls Just Want to Have Fun","id":"Cyndi Lauper|Girls Just Want to Have Fun","c":"de","x":1},
+{"y":1983,"a":"Bonnie Tyler","t":"Total Eclipse of the Heart","id":"Bonnie Tyler|Total Eclipse of the Heart","c":"de","x":1},
+{"y":1984,"a":"Wham!","t":"Wake Me Up Before You Go-Go","id":"Wham!|Wake Me Up Before You Go-Go","c":"de","x":1},
+{"y":1984,"a":"Alphaville","t":"Forever Young","id":"Alphaville|Forever Young","c":"de","x":1},
+{"y":1984,"a":"Herbert Grönemeyer","t":"Männer","id":"Herbert Grönemeyer|Männer","c":"de","x":1,"xa":["Grönemeyer"]},
+{"y":1984,"a":"Queen","t":"I Want to Break Free","id":"Queen|I Want to Break Free","c":"de","x":1},
+{"y":1984,"a":"Ray Parker Jr.","t":"Ghostbusters","id":"Ray Parker Jr.|Ghostbusters","c":"de","x":1},
+{"y":1984,"a":"Bronski Beat","t":"Smalltown Boy","id":"Bronski Beat|Smalltown Boy","c":"de","x":1},
+{"y":1985,"a":"Falco","t":"Rock Me Amadeus","id":"Falco|Rock Me Amadeus","c":"de","x":1},
+{"y":1985,"a":"Modern Talking","t":"Cheri, Cheri Lady","id":"Modern Talking|Cheri, Cheri Lady","c":"de","x":1},
+{"y":1985,"a":"Simple Minds","t":"Don't You (Forget About Me)","id":"Simple Minds|Don't You (Forget About Me)","c":"de","x":1},
+{"y":1985,"a":"Tears for Fears","t":"Everybody Wants to Rule the World","id":"Tears for Fears|Everybody Wants to Rule the World","c":"de","x":1},
+{"y":1986,"a":"Europe","t":"The Final Countdown","id":"Europe|The Final Countdown","c":"de","x":1},
+{"y":1986,"a":"Run-DMC","t":"Walk This Way","id":"Run-DMC|Walk This Way","c":"de","x":1,"xa":["Run DMC feat. Aerosmith","Aerosmith"]},
+{"y":1986,"a":"Madonna","t":"Papa Don't Preach","id":"Madonna|Papa Don't Preach","c":"de","x":1},
+{"y":1986,"a":"Peter Gabriel","t":"Sledgehammer","id":"Peter Gabriel|Sledgehammer","c":"de","x":1},
+{"y":1987,"a":"U2","t":"With or Without You","id":"U2|With or Without You","c":"de","x":1},
+{"y":1987,"a":"Pet Shop Boys","t":"It's a Sin","id":"Pet Shop Boys|It's a Sin","c":"de","x":1},
+{"y":1987,"a":"Bill Medley & Jennifer Warnes","t":"(I've Had) The Time of My Life","id":"Bill Medley & Jennifer Warnes|(I've Had) The Time of My Life","c":"de","x":1},
+{"y":1988,"a":"Die Toten Hosen","t":"Hier kommt Alex","id":"Die Toten Hosen|Hier kommt Alex","c":"de","x":1,"xa":["Hosen"]},
+{"y":1988,"a":"Bobby McFerrin","t":"Don't Worry Be Happy","id":"Bobby McFerrin|Don't Worry Be Happy","c":"de","x":1},
+{"y":1988,"a":"Tracy Chapman","t":"Fast Car","id":"Tracy Chapman|Fast Car","c":"de","x":1},
+{"y":1988,"a":"Milli Vanilli","t":"Girl You Know It's True","id":"Milli Vanilli|Girl You Know It's True","c":"de","x":1},
+{"y":1989,"a":"Roxette","t":"The Look","id":"Roxette|The Look","c":"de","x":1},
+{"y":1989,"a":"Kaoma","t":"Lambada","id":"Kaoma|Lambada","c":"de","x":1},
+{"y":1989,"a":"Depeche Mode","t":"Personal Jesus","id":"Depeche Mode|Personal Jesus","c":"de","x":1},
+{"y":1989,"a":"Technotronic","t":"Pump Up the Jam","id":"Technotronic|Pump Up the Jam","c":"de","x":1},
+{"y":1990,"a":"Depeche Mode","t":"Enjoy the Silence","id":"Depeche Mode|Enjoy the Silence","c":"de","x":1},
+{"y":1990,"a":"Vanilla Ice","t":"Ice Ice Baby","id":"Vanilla Ice|Ice Ice Baby","c":"de","x":1},
+{"y":1990,"a":"Matthias Reim","t":"Verdammt, ich lieb' dich","id":"Matthias Reim|Verdammt, ich lieb' dich","c":"de","x":1},
+{"y":1990,"a":"Sinéad O'Connor","t":"Nothing Compares 2 U","id":"Sinéad O'Connor|Nothing Compares 2 U","c":"de","x":1},
+{"y":1991,"a":"Die Prinzen","t":"Millionär","id":"Die Prinzen|Millionär","c":"de","x":1},
+{"y":1991,"a":"Scorpions","t":"Wind of Change","id":"Scorpions|Wind of Change","c":"de","x":1},
+{"y":1995,"a":"Michael Jackson","t":"Earth Song","id":"Michael Jackson|Earth Song","c":"de","x":1},
+{"y":1996,"a":"Fettes Brot","t":"Jein","id":"Fettes Brot|Jein","c":"de","x":1},
+{"y":1999,"a":"Red Hot Chili Peppers","t":"Scar Tissue","id":"Red Hot Chili Peppers|Scar Tissue","c":"de","x":1,"xa":["RHCP","Chili Peppers"]},
+{"y":2005,"a":"The Pussycat Dolls","t":"Don't Cha","id":"The Pussycat Dolls|Don't Cha","c":"de","x":1},
+{"y":2005,"a":"Tokio Hotel","t":"Durch den Monsun","id":"Tokio Hotel|Durch den Monsun","c":"de","x":1},
+{"y":2005,"a":"Coldplay","t":"Fix You","id":"Coldplay|Fix You","c":"de","x":1},
+{"y":2005,"a":"Madonna","t":"Hung Up","id":"Madonna|Hung Up","c":"de","x":1},
+{"y":2007,"a":"Mika","t":"Grace Kelly","id":"Mika|Grace Kelly","c":"de","x":1},
+{"y":2007,"a":"Die Ärzte","t":"Junge","id":"Die Ärzte|Junge","c":"de","x":1},
+{"y":2010,"a":"Lena","t":"Satellite","id":"Lena|Satellite","c":"de","x":1,"xa":["Lena Meyer-Landrut"]},
+{"y":2010,"a":"Unheilig","t":"Geboren um zu leben","id":"Unheilig|Geboren um zu leben","c":"de","x":1},
+{"y":2010,"a":"Shakira","t":"Waka Waka (This Time for Africa)","id":"Shakira|Waka Waka (This Time for Africa)","c":"de","x":1},
+{"y":2014,"a":"Sia","t":"Chandelier","id":"Sia|Chandelier","c":"de","x":1},
+{"y":2014,"a":"Meghan Trainor","t":"All About That Bass","id":"Meghan Trainor|All About That Bass","c":"de","x":1},
+{"y":2015,"a":"Namika","t":"Lieblingsmensch","id":"Namika|Lieblingsmensch","c":"de","x":1},
+{"y":2015,"a":"Justin Bieber","t":"Sorry","id":"Justin Bieber|Sorry","c":"de","x":1},
+{"y":2015,"a":"Major Lazer","t":"Lean On","id":"Major Lazer|Lean On","c":"de","x":1},
+{"y":2016,"a":"Justin Timberlake","t":"Can't Stop the Feeling!","id":"Justin Timberlake|Can't Stop the Feeling!","c":"de","x":1},
+{"y":2016,"a":"Rag'n'Bone Man","t":"Human","id":"Rag'n'Bone Man|Human","c":"de","x":1},
+{"y":2016,"a":"Sia","t":"Cheap Thrills","id":"Sia|Cheap Thrills","c":"de","x":1},
+{"y":2017,"a":"Portugal. The Man","t":"Feel It Still","id":"Portugal. The Man|Feel It Still","c":"de","x":1},
+{"y":2017,"a":"Imagine Dragons","t":"Thunder","id":"Imagine Dragons|Thunder","c":"de","x":1},
+{"y":2018,"a":"Ariana Grande","t":"thank u, next","id":"Ariana Grande|thank u, next","c":"de","x":1},
+{"y":2018,"a":"Lady Gaga & Bradley Cooper","t":"Shallow","id":"Lady Gaga & Bradley Cooper|Shallow","c":"de","x":1},
+{"y":2018,"a":"Childish Gambino","t":"This Is America","id":"Childish Gambino|This Is America","c":"de","x":1},
+{"y":2018,"a":"George Ezra","t":"Shotgun","id":"George Ezra|Shotgun","c":"de","x":1},
+{"y":2019,"a":"Apache 207","t":"Roller","id":"Apache 207|Roller","c":"de","x":1,"xa":["Apache"]},
+{"y":2019,"a":"Tones and I","t":"Dance Monkey","id":"Tones and I|Dance Monkey","c":"de","x":1},
+{"y":2019,"a":"Dua Lipa","t":"Don't Start Now","id":"Dua Lipa|Don't Start Now","c":"de","x":1},
+{"y":2020,"a":"Dua Lipa","t":"Levitating","id":"Dua Lipa|Levitating","c":"de","x":1},
+{"y":2020,"a":"BTS","t":"Dynamite","id":"BTS|Dynamite","c":"de","x":1,"xa":["Bangtan"]},
+{"y":2020,"a":"Joel Corry & MNEK","t":"Head & Heart","id":"Joel Corry & MNEK|Head & Heart","c":"de","x":1},
+{"y":2020,"a":"Ava Max","t":"Kings & Queens","id":"Ava Max|Kings & Queens","c":"de","x":1},
+{"y":2020,"a":"Glass Animals","t":"Heat Waves","id":"Glass Animals|Heat Waves","c":"de","x":1},
+{"y":2021,"a":"Adele","t":"Easy on Me","id":"Adele|Easy on Me","c":"de","x":1},
+{"y":2021,"a":"Ed Sheeran","t":"Bad Habits","id":"Ed Sheeran|Bad Habits","c":"de","x":1},
+{"y":2021,"a":"Lil Nas X","t":"MONTERO (Call Me by Your Name)","id":"Lil Nas X|MONTERO (Call Me by Your Name)","c":"de","x":1},
+{"y":2021,"a":"Måneskin","t":"Zitti e buoni","id":"Måneskin|Zitti e buoni","c":"de","x":1},
+{"y":2022,"a":"DJ Robin & Schürze","t":"Layla","id":"DJ Robin & Schürze|Layla","c":"de","x":1},
+{"y":2022,"a":"Taylor Swift","t":"Anti-Hero","id":"Taylor Swift|Anti-Hero","c":"de","x":1},
+{"y":2023,"a":"Dua Lipa","t":"Dance the Night","id":"Dua Lipa|Dance the Night","c":"de","x":1},
+{"y":2023,"a":"Billie Eilish","t":"What Was I Made For?","id":"Billie Eilish|What Was I Made For?","c":"de","x":1},
+{"y":2023,"a":"Jung Kook","t":"Seven","id":"Jung Kook|Seven","c":"de","x":1},
+{"y":2024,"a":"Shaboozey","t":"A Bar Song (Tipsy)","id":"Shaboozey|A Bar Song (Tipsy)","c":"de","x":1},
+{"y":2025,"a":"Lady Gaga","t":"Abracadabra","id":"Lady Gaga|Abracadabra","c":"de","x":1},
+{"y":2025,"a":"Doechii","t":"Anxiety","id":"Doechii|Anxiety","c":"de","x":1},
+{"y":2025,"a":"Taylor Swift","t":"The Fate of Ophelia","id":"Taylor Swift|The Fate of Ophelia","c":"de","x":1}
 ];
+const YMIN = 1960, YMAX = 2025;
 /*MATCH*/
 /* ===== Antworten prüfen: Tippfehler, Groß/klein, Umlaute, Artikel und Klammerzusätze sind egal ===== */
 function norm(s){
@@ -2638,9 +2828,12 @@ function parseYear(v){
   const n = +m[0]; if (m[0].length === 4) return n;
   return m[0].length === 2 ? (n > 40 ? 1900 + n : 2000 + n) : 0;
 }
+const ALL_T = new Set(SONGS.flatMap(s => titleForms(s.t).map(squash))), ALL_A = new Set(SONGS.flatMap(s => artistForms(s.a).map(squash)));
 function check(song, ans, tol){
-  const isT = g => [...titleForms(song.t), ...(song.xt || [])].some(f => close(g, f));
-  const isA = g => [...artistForms(song.a), ...(song.xa || [])].some(f => close(g, f));
+  // Genau der Name eines anderen Songs oder Interpreten aus der Liste ist kein Tippfehler
+  const hit = (g, forms, all) => { const q = squash(g); return !!q && (forms.some(f => squash(f) === q) || (!all.has(q) && forms.some(f => close(g, f)))); };
+  const isT = g => hit(g, [...titleForms(song.t), ...(song.xt || [])], ALL_T);
+  const isA = g => hit(g, [...artistForms(song.a), ...(song.xa || [])], ALL_A);
   const y = parseYear(ans.y);
   let a = isA(ans.a), t = isT(ans.t);
   if (!a && !t && isA(ans.t) && isT(ans.a)) a = t = true;                  // Felder vertauscht
@@ -2723,9 +2916,12 @@ setInterval(drawTray, 10000);
 function hostApp(saved){
   document.body.className = "host";
   const audio = $("audio"), SAVE = "cn-leitung";
-  const CFG = { count: 20, secs: 45, tol: 0, dec: [1980, 1990, 2000, 2010, 2020], metal: true };
+  const CFG = { count: 20, secs: 45, tol: 0, dec: [1980, 1990, 2000, 2010, 2020], metal: true, wish: "nur" };
   const S = saved || { room: rnd(6), phase: "lobby", cfg: CFG, players: {}, kicked: [], list: [], idx: -1, game: 0, hist: [], ans: {}, endsAt: 0 };
   if (S.phase === "lock") S.phase = "play";
+  if (!S.cfg.wish) S.cfg.wish = "nur";
+  const found = store.get("cn-itunes") || {};   // schon gefundene Hörproben der Zusatzsongs
+  SONGS.forEach(s => { if (!s.p && found[s.id]) [s.tid, s.p] = found[s.id]; });
   let net = null, aState = "idle", timerOn = !!S.endsAt;
   const save = () => store.set(SAVE, S);
   const link = location.href.split("#")[0] + "#" + S.room;
@@ -2735,14 +2931,55 @@ function hostApp(saved){
   const score = id => S.hist.reduce((n, r) => { const x = r && r[id]; return n + (x ? x.y + x.a + x.t : 0); }, 0);
   const ranked = () => { const a = Object.entries(S.players).map(([id, p]) => ({ id, name: p.name, s: score(id) })).sort((x, y) => y.s - x.s || x.name.localeCompare(y.name, "de"));
     a.forEach((p, i) => p.r = i && a[i-1].s === p.s ? a[i-1].r : i + 1); return a; };
-  const pool = () => SONGS.map((_, i) => i).filter(i => S.cfg.dec.includes(Math.floor(SONGS[i].y / 10) * 10) && (S.cfg.metal || !SONGS[i].m));
+  const pool = () => SONGS.map((_, i) => i).filter(i => !SONGS[i].x && S.cfg.dec.includes(Math.floor(SONGS[i].y / 10) * 10) && (S.cfg.metal || !SONGS[i].m));
+
+  const cleanW = w => (Array.isArray(w) ? w : []).slice(0, 2).map(Number).filter(y => Number.isInteger(y) && y >= YMIN && y <= YMAX);
+  const wishes = () => S.cfg.wish === "aus" ? [] : Object.values(S.players).flatMap(p => p.w || []);
+  const ofYear = y => SONGS.map((_, i) => i).filter(i => SONGS[i].y === y && (S.cfg.metal || !SONGS[i].m));
+
+  /* --- Hörproben der Zusatzsongs bei Apple suchen --- */
+  function jsonp(url){ return new Promise(ok => { const cb = "cn" + rnd(10), el = document.createElement("script");
+    const end = r => { clearTimeout(t); window[cb] = () => {}; el.remove(); ok(r); }, t = setTimeout(end, 9000);
+    window[cb] = end; el.onerror = () => end(); el.src = url + "&callback=" + cb; document.head.appendChild(el); }); }
+  const BAD = /\b(live|remix|mix|rmx|karaoke|tribute|cover|instrumental|acoustic|akustik|unplugged|sped|slowed|medley|demo|re-?recorded|originally|style of|workout|lullaby|rehearsal|take \d+)\b/i;
+  function pick(s, res){ return (res || []).find(r => { if (!r.previewUrl) return false;
+    const extra = squash(s.t + s.a), name = r.trackName || "", rest = name + " " + (r.collectionName || "");
+    if (BAD.test(name) || /karaoke|tribute|made famous|re-?recorded/i.test(rest + " " + r.artistName)) return false;
+    const plain = name.replace(/\s*[([].*$/, "").replace(/\s+-\s+.*$/, "");
+    return extra && [name, plain].some(n => titleForms(s.t).some(f => close(n, f))) && artistForms(s.a).some(f => close(r.artistName, f)); }); }
+  const running = {};
+  function resolve(i){
+    const s = SONGS[i]; if (s.p) return Promise.resolve(true);
+    return running[i] || (running[i] = (async () => {
+      for (const c of ["de", "us"]) {
+        const r = await jsonp("https://itunes.apple.com/search?media=music&entity=song&limit=25&country=" + c + "&term=" + encodeURIComponent(s.a.replace(/&/g, " ") + " " + s.t.replace(/[()]/g, "")));
+        const hit = pick(s, r && r.results);
+        if (hit) { s.p = hit.previewUrl; s.tid = hit.trackId; s.c = c; found[s.id] = [s.tid, s.p]; store.set("cn-itunes", found); return true; }
+      }
+      return false;
+    })().finally(() => delete running[i]));
+  }
+  const dead = new Set();
+  async function ready(j){                       // Song j abspielbereit machen, notfalls gegen einen aus demselben Jahr tauschen
+    const game = S.game;
+    for (let n = 0; n < 4 && S.game === game && j < S.list.length; n++) {
+      const i = S.list[j]; if (await resolve(i)) return true;
+      if (S.game !== game) return false;
+      dead.add(i);
+      const free = a => shuffle(a.filter(k => !S.list.includes(k) && !dead.has(k))).sort((a, b) => !!SONGS[b].p - !!SONGS[a].p);
+      const y = SONGS[i].y, alt = [y, y - 1, y + 1].map(v => free(ofYear(v))).find(a => a.length) || free(pool());
+      if (!alt.length) return false;
+      S.list[j] = alt[0]; save();
+    }
+    return false;
+  }
 
   /* --- Nachrichten --- */
   function push(){
     if (!net) return;
     const m = { q: nextStamp(), ph: S.phase, rid: rid(), i: S.idx + 1, n: S.list.length, tol: S.cfg.tol, k: S.kicked,
       left: S.endsAt ? Math.max(0, S.endsAt - Date.now()) : -1,
-      p: ranked().map(p => { const a = S.ans[p.id]; return [p.id, p.name, p.s, p.r, a ? a.rev : 0, a && a.done ? 1 : 0]; }) };
+      p: ranked().map(p => { const a = S.ans[p.id]; return [p.id, p.name, p.s, p.r, a ? a.rev : 0, a && a.done ? 1 : 0, (S.players[p.id].w || []).join("-")]; }) };
     if (S.phase === "reveal") { const s = song(); m.sol = [s.y, s.a, s.t]; m.res = S.hist[S.idx] || {}; }
     net.send(m);
   }
@@ -2755,8 +2992,8 @@ function hostApp(saved){
         if (Object.keys(S.players).length >= 80) return;
         let nm = name, i = 2; const taken = new Set(Object.values(S.players).map(p => p.name.toLowerCase()));
         while (taken.has(nm.toLowerCase())) nm = name + " " + i++;
-        S.players[m.id] = { name: nm }; save(); draw();
-      }
+        S.players[m.id] = { name: nm, w: cleanW(m.w) }; save(); draw();
+      } else if (m.w) { known.w = cleanW(m.w); save(); if (S.phase === "lobby") draw(); }
       push();
     } else if (m.k === "ans" && S.players[m.id] && m.rid === rid() && (S.phase === "play" || S.phase === "lock")) {
       const old = S.ans[m.id]; if (old && old.rev >= m.rev) return push();
@@ -2770,14 +3007,23 @@ function hostApp(saved){
   function start(){
     const played = new Set(store.get("cn-gespielt") || []), all = pool();
     // erst Songs, die an diesem Gerät noch nicht liefen
-    const fresh = shuffle(all.filter(i => !played.has(SONGS[i].id))), old = shuffle(all.filter(i => played.has(SONGS[i].id)));
-    S.list = [...fresh, ...old]; if (S.cfg.count) S.list = S.list.slice(0, S.cfg.count);
+    const order = a => { shuffle(a); return [...a.filter(i => !played.has(SONGS[i].id)), ...a.filter(i => played.has(SONGS[i].id))]; };
+    const count = S.cfg.count, max = !count ? Infinity : S.cfg.wish === "halb" ? Math.ceil(count / 2) : count;
+    // reihum: erst von allen ein Wunschjahr, dann das zweite, dann von vorn
+    const people = S.cfg.wish === "aus" ? [] : shuffle(Object.values(S.players).filter(p => (p.w || []).length).map(p => shuffle([...p.w])));
+    const turns = [...people.map(w => w[0]), ...people.filter(w => w[1]).map(w => w[1])], stock = {}, list = [];
+    turns.forEach(y => stock[y] = stock[y] || order(ofYear(y)));
+    for (let more = true; more && list.length < max;) { more = false;
+      for (const y of turns) if (stock[y].length && list.length < max) { list.push(stock[y].shift()); more = true; } }
+    const rest = order(all.filter(i => !list.includes(i)));
+    if (!list.length || count || S.cfg.wish === "halb") list.push(...rest.slice(0, count ? count - list.length : rest.length));
+    S.list = shuffle(list);
+    const f = S.list.findIndex(i => SONGS[i].p); if (f > 0) [S.list[0], S.list[f]] = [S.list[f], S.list[0]];   // sofort startklar
     S.game = Date.now(); S.hist = []; S.idx = -1; next();
   }
   function next(){
     if (S.idx + 1 >= S.list.length) return finish();
     S.idx++; S.phase = "play"; S.ans = {}; S.endsAt = 0; timerOn = false; save(); draw(); push(); playSong(true); wake();
-    const p = store.get("cn-gespielt") || []; if (!p.includes(song().id)) store.set("cn-gespielt", [...p, song().id].slice(-SONGS.length));
   }
   function reveal(){
     if (S.phase !== "play") return;
@@ -2794,8 +3040,15 @@ function hostApp(saved){
 
   /* --- Musik --- */
   let retried = false, loadT = 0;
-  function playSong(fresh){
-    const s = song(); if (!s) return;
+  async function playSong(fresh){
+    if (!song()) return;
+    if (!song().p) {
+      const r = rid(); aState = "loading"; drawAudio(); const ok = await ready(S.idx);
+      if (rid() !== r || S.phase !== "play") return;
+      if (!ok) { aState = "idle"; drawAudio(); return box("Für dieses Jahr lässt sich gerade kein Song laden. Prüfe die Internetverbindung oder überspringe ihn.", [["Nochmal versuchen", () => { dead.clear(); playSong(true); }], ["Song überspringen", skip]]); }
+      fresh = true;
+    }
+    const s = song();
     if (fresh || audio.src !== s.p) { retried = false; audio.src = s.p; }
     else if (audio.ended) audio.currentTime = 0;
     aState = "loading"; drawAudio(); go();
@@ -2813,9 +3066,11 @@ function hostApp(saved){
     const s = song(), cb = "cn" + Date.now(), el = document.createElement("script");
     const end = u => { delete window[cb]; el.remove(); if (song() !== s || aState !== "loading") return; if (u) s.p = u; audio.src = s.p; go(); };
     window[cb] = r => end(r && r.results && r.results[0] && r.results[0].previewUrl);
-    el.onerror = () => end(); el.src = "https://itunes.apple.com/lookup?id=" + s.id + "&country=" + s.c + "&callback=" + cb; document.head.appendChild(el);
+    el.onerror = () => end(); el.src = "https://itunes.apple.com/lookup?id=" + (s.tid || s.id) + "&country=" + s.c + "&callback=" + cb; document.head.appendChild(el);
   }
   audio.onplaying = () => { clearTimeout(loadT); aState = "playing"; drawAudio();
+    if (S.phase === "play") { const p = store.get("cn-gespielt") || []; if (!p.includes(song().id)) store.set("cn-gespielt", [...p, song().id].slice(-SONGS.length));
+      const g = S.game, n = S.idx + 1; ready(n).then(() => { if (S.game === g) ready(n + 1); }); }   // die nächsten beiden vorbereiten
     if (S.phase === "play" && !timerOn) { timerOn = true; if (S.cfg.secs) { S.endsAt = Date.now() + S.cfg.secs * 1000; save(); push(); } } };
   audio.onpause = () => { if (aState === "playing") { aState = "idle"; drawAudio(); } };
   audio.onended = () => { aState = "idle"; drawAudio(); };
@@ -2838,8 +3093,9 @@ function hostApp(saved){
           <span>Songs</span><div class="opts">${[10,20,30,0].map(n => opt("count", n, n || "Alle", c.count === n)).join("")}</div>
           <span>Zeit pro Song</span><div class="opts">${[30,45,60,0].map(n => opt("secs", n, n ? n + " Sek." : "Ohne Limit", c.secs === n)).join("")}</div>
           <span>Jahr zählt</span><div class="opts">${opt("tol", 0, "Nur genau", c.tol === 0) + opt("tol", 1, "± 1 Jahr", c.tol === 1) + opt("tol", 2, "± 2 Jahre", c.tol === 2)}</div>
-          <span>Musik</span><div class="opts">${[1980,1990,2000,2010,2020].map(d => opt("dec", d, (d < 2000 ? d - 1900 : d) + "er", c.dec.includes(d))).join("") + opt("metal", 1, "Metal und Punk", c.metal)}</div>
-        </div><p class="quiet">${pl(pool().length, "Song", "Songs")} in der Auswahl. Je ein Punkt für Jahr, Interpret und Titel.</p></div></section></div></div>`;
+          <span>Wunschjahre</span><div class="opts">${opt("wish", "nur", "Nur diese", c.wish === "nur") + opt("wish", "halb", "Zur Hälfte", c.wish === "halb") + opt("wish", "aus", "Aus", c.wish === "aus")}</div>
+          <span>Übrige Musik</span><div class="opts">${[1980,1990,2000,2010,2020].map(d => opt("dec", d, (d < 2000 ? d - 1900 : d) + "er", c.dec.includes(d))).join("") + opt("metal", 1, "Metal und Punk", c.metal)}</div>
+        </div><p class="quiet">${wishes().length ? pl(wishes().length, "Wunschjahr ist", "Wunschjahre sind") + " eingegangen. " + (c.wish === "nur" ? "Die übrige Musik füllt nur auf." : "Die andere Hälfte kommt aus der übrigen Musik.") : pl(pool().length, "Song", "Songs") + " in der Auswahl."} Je ein Punkt für Jahr, Interpret und Titel.</p></div></section></div></div>`;
       nav = `<button class="btn def main" id="main">Spiel starten</button>`;
     } else if (S.phase === "play" || S.phase === "lock") {
       D.innerHTML = `<div class="cols play"><section class="win"><div class="bar">Player</div><div class="body">
@@ -2853,9 +3109,10 @@ function hostApp(saved){
         <button class="btn" id="tog"></button><button class="btn" id="skip" ${S.phase === "lock" ? "disabled" : ""}>Überspringen</button>`;
     } else if (S.phase === "reveal") {
       const s = song(), r = S.hist[S.idx], last = S.idx + 1 >= S.list.length;
+      const by = c.wish === "aus" ? [] : Object.values(S.players).filter(p => (p.w || []).includes(s.y)).map(p => p.name);
       const cell = (id, k, v) => `<td><button class="g" data-id="${id}" data-f="${k}" aria-pressed="${!!(r[id] && r[id][k])}">${esc(v) || "leer"}</button></td>`;
       D.innerHTML = `<div class="final win" style="max-width:1500px"><div class="bar">Auflösung, Song ${S.idx + 1} von ${S.list.length}</div><div class="body">
-        <div class="lcd sol"><div class="y">${s.y}</div><div><div class="t">${esc(s.t)}</div><div class="a">${esc(s.a)}</div></div></div>
+        <div class="lcd sol"><div class="y">${s.y}</div><div><div class="t">${esc(s.t)}</div><div class="a">${esc(s.a)}</div>${by.length ? `<div class="w">Wunschjahr von ${esc(by.join(" und "))}</div>` : ""}</div></div>
         <div class="list"><table class="rows"><thead><tr><th>Name</th><th>Jahr</th><th>Interpret</th><th>Titel</th><th class="n">Runde</th><th class="n">Gesamt</th></tr></thead><tbody>
         ${ranked().map(p => { const a = S.ans[p.id] || {}, x = r[p.id]; return `<tr><td>${esc(p.name)}</td>${cell(p.id, "y", a.y) + cell(p.id, "a", a.a) + cell(p.id, "t", a.t)}<td class="n">+${x ? x.y + x.a + x.t : 0}</td><td class="n">${p.s}</td></tr>`; }).join("")}
         </tbody></table></div><p class="quiet">Falsch gewertet? Antwort antippen, dann wechselt sie zwischen richtig und falsch.</p></div></div>`;
@@ -2875,7 +3132,7 @@ function hostApp(saved){
     if (S.phase === "lobby") {
       $("pt").textContent = r.length ? pl(r.length, "Person ist dabei", "Leute sind dabei") : "Noch niemand dabei";
       L.innerHTML = r.map(p => `<span class="tag">${esc(p.name)}<button data-kick="${esc(p.id)}" aria-label="${esc(p.name)} entfernen">×</button></span>`).join("") || `<p class="quiet">Hier erscheinen die Namen, sobald jemand beitritt.</p>`;
-      $("main").disabled = !r.length || !pool().length;
+      $("main").disabled = !r.length || !(pool().length || wishes().length);
     } else {
       const d = r.filter(p => S.ans[p.id] && S.ans[p.id].done).length;
       $("pt").textContent = d === r.length && d ? "Alle sind fertig" : `${d} von ${r.length} fertig`;
@@ -2912,7 +3169,7 @@ function hostApp(saved){
       const n = document.querySelector(`[data-id="${d.id}"][data-f="${d.f}"]`); n && n.focus(); push(); }
     else if (d.k) { const v = +d.v;
       if (d.k === "dec") c.dec = c.dec.includes(v) ? c.dec.filter(x => x !== v) : [...c.dec, v];
-      else if (d.k === "metal") c.metal = !c.metal; else c[d.k] = v;
+      else if (d.k === "metal") c.metal = !c.metal; else if (d.k === "wish") c.wish = d.v; else c[d.k] = v;
       save(); draw(); }
   };
   document.onkeydown = e => { if (e.code === "Space" && !e.target.closest("button,input")) { e.preventDefault(); mainAct(); } };
@@ -2933,7 +3190,7 @@ function playerApp(room){
   if (me.ans) ans = me.ans;
   const save = () => { me.ans = ans; store.set(KEY, me); };
   const mine = () => st && st.p.find(p => p[0] === me.id);
-  const join = () => me.name && net && net.send({ k: "join", id: me.id, name: me.name });
+  const join = () => me.name && net && net.send({ k: "join", id: me.id, name: me.name, w: me.w || [] });
   const sendAns = () => net && net.send({ k: "ans", id: me.id, ...ans });
   let deb = 0;
   function changed(now){ ans.rev = nextStamp(); save(); clearTimeout(deb); if (now) sendAns(); else deb = setTimeout(sendAns, 400); }
@@ -2943,6 +3200,7 @@ function playerApp(room){
     st = m; seen = Date.now(); if (m.left >= 0) deadline = Date.now() + m.left; else deadline = 0;
     if (m.k.includes(me.id)) { me = { id: rnd(12), name: "" }; store.set(KEY, me); view = ""; draw(); return; }
     if (me.name && !mine()) join();
+    if (m.ph !== "lobby" && me.edit) { me.edit = false; save(); }
     if (m.ph === "play" && ans.rid !== m.rid) { ans = { rid: m.rid, rev: 0, y: "", a: "", t: "", done: false }; save(); }
     draw();
   }
@@ -2950,15 +3208,25 @@ function playerApp(room){
   function table(){ return `<div class="list"><table class="rows"><tbody>${st.p.map(p => `<tr class="${p[0] === me.id ? "me" : ""}"><td class="n">${p[3]}.</td><td>${esc(p[1])}</td><td class="n">${p[2]}</td></tr>`).join("")}</tbody></table></div>`; }
   function draw(){
     const m = mine(), D = $("desk");
-    const v = !me.name ? "name" : !st || !m ? "wait" : st.ph === "lobby" ? "lobby" : st.ph === "play" ? "q" + st.rid + ans.done : st.ph === "lock" ? "lock"
+    const v = !me.name || me.edit ? "name" : !st || !m ? "wait" : st.ph === "lobby" ? "lobby" + (me.w || []) : st.ph === "play" ? "q" + st.rid + ans.done : st.ph === "lock" ? "lock"
       : st.ph === "reveal" ? "r" + st.rid + JSON.stringify(st.res[me.id] || 0) + m[2] + m[3] : "f" + st.p.map(p => p[2]).join();
     if (v !== view) {
       view = v;
       if (v === "name") {
-        D.innerHTML = win("Mitspielen", `<h2>Wie heißt du?</h2><form id="nf" style="display:grid;gap:14px"><input class="field" id="nm" maxlength="20" autocomplete="nickname" enterkeyhint="go" aria-label="Dein Name oder Teamname" placeholder="Name oder Team"><button class="btn def big">Mitspielen</button></form>`);
-        $("nf").onsubmit = e => { e.preventDefault(); const n = $("nm").value.trim(); if (!n) return $("nm").focus(); me.name = n; save(); wake(); join(); draw(); };
+        D.innerHTML = win("Mitspielen", `${me.edit ? "" : "<h2>Wie heißt du?</h2>"}<form id="nf" style="display:grid;gap:14px"><input class="field" id="nm" maxlength="20" autocomplete="nickname" enterkeyhint="go" aria-label="Dein Name oder Teamname" placeholder="Name oder Team">
+          <h2>Aus welchen Jahren willst du Musik hören?</h2>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><label>1. Jahr<input class="field" id="w1" inputmode="numeric" maxlength="4" placeholder="z. B. 1984"></label><label>2. Jahr<input class="field" id="w2" inputmode="numeric" maxlength="4" placeholder="z. B. 2007"></label></div>
+          <p id="wh" role="status">Von ${YMIN} bis ${YMAX}. Du kannst die Felder auch leer lassen.</p>
+          <button class="btn def big">${me.edit ? "Speichern" : "Mitspielen"}</button></form>`);
+        $("nm").value = me.name; $("nm").hidden = !!me.edit;
+        (me.w || []).forEach((y, i) => $("w" + (i + 1)).value = y);
+        $("nf").onsubmit = e => { e.preventDefault(); const n = $("nm").value.trim(); if (!n) return $("nm").focus();
+          const w = []; for (const id of ["w1", "w2"]) { const raw = $(id).value.trim(); if (!raw) continue; const y = parseYear(raw);
+            if (y < YMIN || y > YMAX) { $("wh").innerHTML = `<b class="bad">Bitte ein Jahr von ${YMIN} bis ${YMAX} eintragen.</b>`; return $(id).focus(); } if (!w.includes(y)) w.push(y); }
+          me.name = n; me.w = w; me.edit = false; save(); wake(); join(); draw(); };
       } else if (v === "wait") D.innerHTML = win("Verbinde", `<h2>Hallo ${esc(me.name)}, gleich geht es los.</h2><p id="wt">Ich suche das Spiel.</p>`);
-      else if (v === "lobby") D.innerHTML = win("Du bist dabei", `<h2>Hallo ${esc(m[1])}!</h2><p>Der erste Song startet gleich. Trag Jahr, Interpret und Titel ein, jede richtige Antwort bringt einen Punkt.</p><p>Tippfehler sind egal.</p>`);
+      else if (v.startsWith("lobby")) D.innerHTML = win("Du bist dabei", `<h2>Hallo ${esc(m[1])}!</h2><p>Der erste Song startet gleich. Trag Jahr, Interpret und Titel ein, jede richtige Antwort bringt einen Punkt.</p><p>Tippfehler sind egal.</p>
+        <p>${(me.w || []).length ? "Deine Wunschjahre: " + me.w.join(" und ") : "Du hast noch keine Wunschjahre."}</p><button class="btn" id="ed">${(me.w || []).length ? "Jahre ändern" : "Jahre wünschen"}</button>`), $("ed").onclick = () => { me.edit = true; draw(); };
       else if (v[0] === "q") {
         const dis = ans.done ? "disabled" : "";
         D.innerHTML = win(`Song ${st.i} von ${st.n}`, `<div class="lcd mini"><span>${ans.done ? "Abgegeben" : "Hör genau hin"}</span><b id="cd"></b></div>
@@ -2988,7 +3256,7 @@ function playerApp(room){
     const quiet = Date.now() - seen > 10000, was = online;
     online = net && netOk && !(seen && quiet); if (was !== online) drawTray();
     if ($("wt") && Date.now() - t0 > 9000) $("wt").textContent = "Noch kein Kontakt zum Spiel. Prüfe dein Internet und ob das Spiel auf dem großen Bildschirm offen ist.";
-    if (!mine()) join();
+    if (!mine() || mine()[6] !== (me.w || []).join("-")) join();
     else if (st.ph === "play" && ans.rid === st.rid && ans.rev > mine()[4]) sendAns();   // kam nicht an: nochmal
   }, 2000);
   let netOk = false; const t0 = Date.now(); online = null;
