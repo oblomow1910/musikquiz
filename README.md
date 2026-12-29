@@ -11,7 +11,9 @@ Ein Musikquiz für den Browser. Ein Bildschirm spielt die Songs, alle raten am e
 
 Jahr, Interpret und Titel bringen je einen Punkt. Tippfehler sind egal. Wertet das Spiel etwas falsch, tippt die Spielleitung die Antwort in der Auflösung an.
 
-Vor dem Start einstellbar: Anzahl der Songs, Zeit pro Song, Toleranz beim Jahr, Schwerpunkte und Jahrzehnte.
+**Modus „Nur Jahr“:** In den Einstellungen unter „Spielmodus“ wählbar. Es laufen seltener gespielte Songs aus einer eigenen Liste, getippt wird nur das Jahr. Voreingestellt zählen bis zu zwei Jahre daneben noch, das lässt sich ändern.
+
+Vor dem Start einstellbar: Spielmodus, Anzahl der Songs, Zeit pro Song, Toleranz beim Jahr, Schwerpunkte und Jahrzehnte.
 
 Schwerpunkte: „Stark“ nimmt 70 % der Songs aus den Schwerpunkten, „Leicht“ 40 %. Alle Personen kommen reihum dran, der Rest kommt aus der ganzen Liste.
 
@@ -23,7 +25,7 @@ Das ganze Spiel steckt in `index.html`. Es braucht nur einen Ort für statische 
 
 - **Musik:** 30-Sekunden-Hörproben von Apple, abgespielt auf dem Gerät der Spielleitung. Hier liegen nur Titel, Jahre und Verweise, keine Musikdateien. Die Songs gehören ihren Rechteinhabern.
 - **Verbindung:** Bildschirm und Handys tauschen verschlüsselte Nachrichten über öffentliche MQTT-Server aus. Einen eigenen Server gibt man mit `?broker=wss://adresse/mqtt` an.
-- **Songs:** 703 Titel, direkt in `index.html` in der Liste `SONGS`. Die Jahreszahlen können vereinzelt Fehler enthalten.
+- **Songs:** 703 Titel und 205 seltener gespielte für „Nur Jahr“, direkt in `index.html` in der Liste `SONGS`. Die Jahreszahlen können vereinzelt Fehler enthalten.
 
 Gedacht für private Spieleabende.
 

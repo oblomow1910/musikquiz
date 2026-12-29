@@ -3163,11 +3163,219 @@ const SONGS = [
 {"y":2025,"a":"Justin Bieber","t":"DAISIES","id":"Justin Bieber|DAISIES","c":"de"},
 {"y":2025,"a":"Olivia Dean","t":"Man I Need","id":"Olivia Dean|Man I Need","c":"de"}
 ];
+/* ===== Seltener gespielte Songs für den Modus „Nur Jahr“ (u: 1): Jahr, Interpret, Titel. Hörproben sucht das Spiel selbst ===== */
+SONGS.push(...[
+[1960,"The Ventures","Walk, Don't Run"],
+[1960,"Johnny Burnette","You're Sixteen"],
+[1960,"Rosie & The Originals","Angel Baby"],
+[1961,"The Mar-Keys","Last Night"],
+[1961,"Ernie K-Doe","Mother-in-Law"],
+[1961,"Gene McDaniels","A Hundred Pounds of Clay"],
+[1962,"Claude King","Wolverton Mountain"],
+[1962,"The Orlons","The Wah-Watusi"],
+[1962,"Barbara Lynn","You'll Lose a Good Thing"],
+[1963,"Rufus Thomas","Walking the Dog"],
+[1963,"The Jaynetts","Sally Go 'Round the Roses"],
+[1963,"Doris Troy","Just One Look"],
+[1964,"The Honeycombs","Have I the Right?"],
+[1964,"The Zombies","She's Not There"],
+[1964,"The Dixie Cups","Chapel of Love"],
+[1965,"Fontella Bass","Rescue Me"],
+[1965,"The McCoys","Hang On Sloopy"],
+[1965,"Barry McGuire","Eve of Destruction"],
+[1966,"Los Bravos","Black Is Black"],
+[1966,"Love","7 and 7 Is"],
+[1966,"The Left Banke","Walk Away Renée"],
+[1967,"The Box Tops","The Letter"],
+[1967,"Strawberry Alarm Clock","Incense and Peppermints"],
+[1967,"Small Faces","Itchycoo Park"],
+[1968,"The Crazy World of Arthur Brown","Fire"],
+[1968,"Status Quo","Pictures of Matchstick Men"],
+[1968,"Canned Heat","On the Road Again"],
+[1969,"Thunderclap Newman","Something in the Air"],
+[1969,"Shocking Blue","Venus"],
+[1969,"Jethro Tull","Living in the Past"],
+[1970,"Christie","Yellow River"],
+[1970,"Freda Payne","Band of Gold"],
+[1970,"Dave Edmunds","I Hear You Knocking"],
+[1971,"The Undisputed Truth","Smiling Faces Sometimes"],
+[1971,"Sly & The Family Stone","Family Affair"],
+[1971,"Jean Knight","Mr. Big Stuff"],
+[1972,"Looking Glass","Brandy (You're a Fine Girl)"],
+[1972,"Hot Butter","Popcorn"],
+[1972,"Mott the Hoople","All the Young Dudes"],
+[1973,"Golden Earring","Radar Love"],
+[1973,"Ann Peebles","I Can't Stand the Rain"],
+[1973,"Nazareth","This Flight Tonight"],
+[1974,"Sparks","This Town Ain't Big Enough for Both of Us"],
+[1974,"William DeVaughn","Be Thankful for What You Got"],
+[1974,"Bachman-Turner Overdrive","You Ain't Seen Nothing Yet"],
+[1975,"Steve Harley & Cockney Rebel","Make Me Smile (Come Up and See Me)"],
+[1975,"Van McCoy","The Hustle"],
+[1975,"Silver Convention","Fly, Robin, Fly"],
+[1976,"Blue Öyster Cult","(Don't Fear) The Reaper"],
+[1976,"Candi Staton","Young Hearts Run Free"],
+[1976,"Thin Lizzy","The Boys Are Back in Town"],
+[1977,"Space","Magic Fly"],
+[1977,"Ram Jam","Black Betty"],
+[1977,"Television","Marquee Moon"],
+[1978,"Buzzcocks","Ever Fallen in Love (With Someone You Shouldn't've)"],
+[1978,"Gerry Rafferty","Baker Street"],
+[1978,"Marshall Hain","Dancing in the City"],
+[1979,"M","Pop Muzik"],
+[1979,"Tubeway Army","Are 'Friends' Electric?"],
+[1979,"Anita Ward","Ring My Bell"],
+[1980,"The Vapors","Turning Japanese"],
+[1980,"Martha and the Muffins","Echo Beach"],
+[1980,"Split Enz","I Got You"],
+[1981,"Kim Carnes","Bette Davis Eyes"],
+[1981,"Laurie Anderson","O Superman"],
+[1981,"The Specials","Ghost Town"],
+[1982,"A Flock of Seagulls","I Ran (So Far Away)"],
+[1982,"Taco","Puttin' on the Ritz"],
+[1982,"Hubert Kah","Sternenhimmel"],
+[1982,"UKW","Sommersprossen"],
+[1983,"Big Country","In a Big Country"],
+[1983,"Re-Flex","The Politics of Dancing"],
+[1983,"Matthew Wilder","Break My Stride"],
+[1984,"Murray Head","One Night in Bangkok"],
+[1984,"Talk Talk","Such a Shame"],
+[1984,"Laura Branigan","Self Control"],
+[1985,"Baltimora","Tarzan Boy"],
+[1985,"Scritti Politti","Perfect Way"],
+[1985,"Propaganda","Duel"],
+[1986,"Timbuk 3","The Future's So Bright, I Gotta Wear Shades"],
+[1986,"Stan Ridgway","Camouflage"],
+[1986,"Cutting Crew","(I Just) Died in Your Arms"],
+[1986,"Rio Reiser","König von Deutschland"],
+[1987,"The Sisters of Mercy","This Corrosion"],
+[1987,"T'Pau","China in Your Hand"],
+[1987,"Midnight Oil","Beds Are Burning"],
+[1988,"The Church","Under the Milky Way"],
+[1988,"Edie Brickell & New Bohemians","What I Am"],
+[1988,"Womack & Womack","Teardrops"],
+[1989,"The Stone Roses","She Bangs the Drums"],
+[1989,"Soul II Soul","Back to Life (However Do You Want Me)"],
+[1989,"Tom Petty","Free Fallin'"],
+[1990,"Jesus Jones","Right Here, Right Now"],
+[1990,"Happy Mondays","Step On"],
+[1990,"Adamski","Killer"],
+[1991,"Crystal Waters","Gypsy Woman (She's Homeless)"],
+[1991,"Massive Attack","Unfinished Sympathy"],
+[1991,"Chesney Hawkes","The One and Only"],
+[1992,"Shakespears Sister","Stay"],
+[1992,"Sophie B. Hawkins","Damn I Wish I Was Your Lover"],
+[1992,"Arrested Development","Tennessee"],
+[1993,"Björk","Human Behaviour"],
+[1993,"The Breeders","Cannonball"],
+[1993,"Crash Test Dummies","Mmm Mmm Mmm Mmm"],
+[1993,"Element of Crime","Weißes Papier"],
+[1994,"Portishead","Glory Box"],
+[1994,"Selig","Ohne Dich"],
+[1994,"Edwyn Collins","A Girl Like You"],
+[1995,"Tocotronic","Digital ist besser"],
+[1995,"Supergrass","Alright"],
+[1995,"Skee-Lo","I Wish"],
+[1995,"Fettes Brot","Nordisch by Nature"],
+[1996,"Eels","Novocaine for the Soul"],
+[1996,"Space","Female of the Species"],
+[1996,"Cake","The Distance"],
+[1997,"Cornershop","Brimful of Asha"],
+[1997,"Smash Mouth","Walkin' on the Sun"],
+[1997,"Marcy Playground","Sex and Candy"],
+[1998,"Air","Sexy Boy"],
+[1998,"Semisonic","Closing Time"],
+[1998,"Placebo","Pure Morning"],
+[1999,"Len","Steal My Sunshine"],
+[1999,"Basement Jaxx","Red Alert"],
+[1999,"Freundeskreis","Esperanto"],
+[1999,"Blumfeld","Tausend Tränen tief"],
+[2000,"Spiller","Groovejet (If This Ain't Love)"],
+[2000,"At the Drive-In","One Armed Scissor"],
+[2000,"Reamonn","Supergirl"],
+[2001,"Alien Ant Farm","Smooth Criminal"],
+[2001,"The Strokes","Last Nite"],
+[2001,"Roger Sanchez","Another Chance"],
+[2002,"The Vines","Get Free"],
+[2002,"The Libertines","Up the Bracket"],
+[2002,"Interpol","Obstacle 1"],
+[2003,"Fountains of Wayne","Stacy's Mom"],
+[2003,"Yeah Yeah Yeahs","Maps"],
+[2003,"The Postal Service","Such Great Heights"],
+[2004,"Scissor Sisters","Take Your Mama"],
+[2004,"Modest Mouse","Float On"],
+[2004,"Keane","Somewhere Only We Know"],
+[2005,"Editors","Munich"],
+[2005,"LCD Soundsystem","Daft Punk Is Playing at My House"],
+[2005,"Maxïmo Park","Apply Some Pressure"],
+[2006,"Peter Bjorn and John","Young Folks"],
+[2006,"The Kooks","Naïve"],
+[2006,"The Fratellis","Chelsea Dagger"],
+[2007,"Feist","1234"],
+[2007,"Klaxons","Golden Skans"],
+[2007,"The Wombats","Let's Dance to Joy Division"],
+[2008,"Empire of the Sun","Walking on a Dream"],
+[2008,"Vampire Weekend","A-Punk"],
+[2008,"Fleet Foxes","White Winter Hymnal"],
+[2009,"The xx","Crystalised"],
+[2009,"Florence + The Machine","Rabbit Heart (Raise It Up)"],
+[2009,"Phoenix","Lisztomania"],
+[2010,"Two Door Cinema Club","What You Know"],
+[2010,"Foster the People","Pumped Up Kicks"],
+[2010,"Arcade Fire","Ready to Start"],
+[2011,"M83","Midnight City"],
+[2011,"The Black Keys","Lonely Boy"],
+[2011,"Metronomy","The Look"],
+[2012,"alt-J","Breezeblocks"],
+[2012,"Tame Impala","Elephant"],
+[2012,"Icona Pop","I Love It"],
+[2013,"HAIM","The Wire"],
+[2013,"Bastille","Pompeii"],
+[2013,"London Grammar","Strong"],
+[2013,"Bilderbuch","Maschin"],
+[2014,"Royal Blood","Figure It Out"],
+[2014,"Future Islands","Seasons (Waiting on You)"],
+[2014,"Wanda","Bologna"],
+[2015,"Jamie xx","Loud Places"],
+[2015,"Tame Impala","Let It Happen"],
+[2015,"Courtney Barnett","Pedestrian at Best"],
+[2016,"The Lumineers","Ophelia"],
+[2016,"Glass Animals","Life Itself"],
+[2016,"Michael Kiwanuka","Love & Hate"],
+[2016,"Von Wegen Lisbeth","Meine Kneipe"],
+[2017,"The War on Drugs","Holding On"],
+[2017,"Lorde","Green Light"],
+[2017,"Wolf Alice","Don't Delete the Kisses"],
+[2018,"Janelle Monáe","Make Me Feel"],
+[2018,"Parcels","Tieduprightnow"],
+[2018,"Rosalía","Malamente"],
+[2019,"Sam Fender","Hypersonic Missiles"],
+[2019,"Vampire Weekend","Harmony Hall"],
+[2019,"Giant Rooks","Wild Stare"],
+[2020,"Phoebe Bridgers","Kyoto"],
+[2020,"Khruangbin","Time (You and I)"],
+[2020,"HAIM","The Steps"],
+[2021,"Wet Leg","Chaise Longue"],
+[2021,"Little Simz","Introvert"],
+[2021,"Inhaler","Cheer Up Baby"],
+[2022,"Steve Lacy","Bad Habit"],
+[2022,"Fontaines D.C.","Jackie Down the Line"],
+[2022,"Paramore","This Is Why"],
+[2023,"Blur","The Narcissist"],
+[2023,"The Last Dinner Party","Nothing Matters"],
+[2023,"Mitski","My Love Mine All Mine"],
+[2024,"Fontaines D.C.","Starburster"],
+[2024,"Vampire Weekend","Capricorn"],
+[2024,"The Cure","Alone"],
+[2025,"Wet Leg","catch these fists"],
+[2025,"Wolf Alice","Bloom Baby Bloom"],
+[2025,"Pulp","Spike Island"]
+].map(([y, a, t]) => ({ y, a, t, id: a + "|" + t, c: "de", u: 1 })));
 const YMIN = 1960, YMAX = 2025;
 const DECS = [1960, 1970, 1980, 1990, 2000, 2010, 2020];
 const SPAN = 3;                                   // Schwerpunkt: gewähltes Jahr ± 3
 const SHARE = { stark: .7, leicht: .4, aus: 0 };  // Anteil der Songs aus den Schwerpunkten
-const VER = 2;                                    // hochzählen, wenn sich die Songliste ändert
+const VER = 3;                                    // hochzählen, wenn sich die Songliste ändert
 /*MATCH*/
 /* ===== Antworten prüfen: Tippfehler, Groß/klein, Umlaute, Artikel und Klammerzusätze sind egal ===== */
 function norm(s){
@@ -3209,7 +3417,8 @@ function parseYear(v){
   const n = +m[0]; if (m[0].length === 4) return n;
   return m[0].length === 2 ? (n > 40 ? 1900 + n : 2000 + n) : 0;
 }
-const ALL_T = new Set(SONGS.flatMap(s => titleForms(s.t).map(squash))), ALL_A = new Set(SONGS.flatMap(s => artistForms(s.a).map(squash)));
+const KNOWN = SONGS.filter(s => !s.u);            // im Modus „Nur Jahr“ werden Namen nicht geprüft
+const ALL_T = new Set(KNOWN.flatMap(s => titleForms(s.t).map(squash))), ALL_A = new Set(KNOWN.flatMap(s => artistForms(s.a).map(squash)));
 function check(song, ans, tol){
   // Genau der Name eines anderen Songs oder Interpreten aus der Liste ist kein Tippfehler
   const hit = (g, forms, all) => { const q = squash(g); return !!q && (forms.some(f => squash(f) === q) || (!all.has(q) && forms.some(f => close(g, f)))); };
@@ -3297,7 +3506,7 @@ setInterval(drawTray, 10000);
 function hostApp(saved){
   document.body.className = "host";
   const audio = $("audio"), SAVE = "cn-leitung";
-  const CFG = { count: 20, secs: 45, tol: 0, dec: [...DECS], wish: "stark" };
+  const CFG = { mode: "klassik", count: 20, secs: 45, tol: 0, dec: [...DECS], wish: "stark" };
   const S = saved || { v: VER, room: rnd(6), phase: "lobby", cfg: CFG, players: {}, kicked: [], list: [], idx: -1, game: 0, hist: [], ans: {}, endsAt: 0 };
   if (S.phase === "lock") S.phase = "play";
   const found = store.get("cn-itunes") || {};   // schon gefundene Hörproben der Zusatzsongs
@@ -3311,12 +3520,14 @@ function hostApp(saved){
   const score = id => S.hist.reduce((n, r) => { const x = r && r[id]; return n + (x ? x.y + x.a + x.t : 0); }, 0);
   const ranked = () => { const a = Object.entries(S.players).map(([id, p]) => ({ id, name: p.name, s: score(id) })).sort((x, y) => y.s - x.s || x.name.localeCompare(y.name, "de"));
     a.forEach((p, i) => p.r = i && a[i-1].s === p.s ? a[i-1].r : i + 1); return a; };
-  const pool = () => SONGS.map((_, i) => i).filter(i => S.cfg.dec.includes(Math.floor(SONGS[i].y / 10) * 10));
+  const yearOnly = () => S.cfg.mode === "jahr";
+  const stock = () => SONGS.map((_, i) => i).filter(i => !!SONGS[i].u === yearOnly());   // Songs des gewählten Modus
+  const pool = () => stock().filter(i => S.cfg.dec.includes(Math.floor(SONGS[i].y / 10) * 10));
 
   const cleanW = w => (Array.isArray(w) ? w : []).slice(0, 2).map(Number).filter(y => Number.isInteger(y) && y >= YMIN && y <= YMAX);
   const wishes = () => S.cfg.wish === "aus" ? [] : Object.values(S.players).flatMap(p => p.w || []);
-  const ofYear = y => SONGS.map((_, i) => i).filter(i => SONGS[i].y === y);
-  const near = y => SONGS.map((_, i) => i).filter(i => Math.abs(SONGS[i].y - y) <= SPAN);
+  const ofYear = y => stock().filter(i => SONGS[i].y === y);
+  const near = y => stock().filter(i => Math.abs(SONGS[i].y - y) <= SPAN);
 
   /* --- Hörproben der Zusatzsongs bei Apple suchen --- */
   function jsonp(url){ return new Promise(ok => { const cb = "cn" + rnd(10), el = document.createElement("script");
@@ -3358,7 +3569,7 @@ function hostApp(saved){
   /* --- Nachrichten --- */
   function push(){
     if (!net) return;
-    const m = { q: nextStamp(), ph: S.phase, rid: rid(), i: S.idx + 1, n: S.list.length, tol: S.cfg.tol, k: S.kicked,
+    const m = { q: nextStamp(), ph: S.phase, rid: rid(), i: S.idx + 1, n: S.list.length, tol: S.cfg.tol, yo: yearOnly() ? 1 : 0, k: S.kicked,
       left: S.endsAt ? Math.max(0, S.endsAt - Date.now()) : -1,
       p: ranked().map(p => { const a = S.ans[p.id]; return [p.id, p.name, p.s, p.r, a ? a.rev : 0, a && a.done ? 1 : 0, (S.players[p.id].w || []).join("-")]; }) };
     if (S.phase === "reveal") { const s = song(); m.sol = [s.y, s.a, s.t]; m.res = S.hist[S.idx] || {}; }
@@ -3414,7 +3625,7 @@ function hostApp(saved){
     S.phase = "lock"; S.endsAt = 0; draw(); push();
     setTimeout(() => {              // kurz warten, bis die letzten Eingaben da sind
       if (S.phase !== "lock") return;
-      const r = {}; for (const id in S.players) r[id] = check(song(), S.ans[id] || {}, S.cfg.tol);
+      const r = {}; for (const id in S.players) { const a = S.ans[id] || {}; r[id] = check(song(), yearOnly() ? { y: a.y } : a, S.cfg.tol); }
       S.hist[S.idx] = r; S.phase = "reveal"; save(); draw(); push();
     }, 1400);
   }
@@ -3474,18 +3685,19 @@ function hostApp(saved){
         <div class="lcd code">${S.room}</div><p class="addr">${esc(location.host + location.pathname)}</p></div></section>
         <div class="stack"><section class="win"><div class="bar" id="pt"></div><div class="body"><div class="list tags" id="pl"></div></div></section>
         <section class="win"><div class="bar">Einstellungen</div><div class="body"><div class="set">
+          <span>Spielmodus</span><div class="opts">${opt("mode", "klassik", "Klassisch", !yearOnly()) + opt("mode", "jahr", "Nur Jahr", yearOnly())}</div>
           <span>Songs</span><div class="opts">${[10,20,30,0].map(n => opt("count", n, n || "Alle", c.count === n)).join("")}</div>
           <span>Zeit pro Song</span><div class="opts">${[30,45,60,0].map(n => opt("secs", n, n ? n + " Sek." : "Ohne Limit", c.secs === n)).join("")}</div>
           <span>Jahr zählt</span><div class="opts">${opt("tol", 0, "Nur genau", c.tol === 0) + opt("tol", 1, "± 1 Jahr", c.tol === 1) + opt("tol", 2, "± 2 Jahre", c.tol === 2)}</div>
           <span>Schwerpunkte</span><div class="opts">${opt("wish", "stark", "Stark", c.wish === "stark") + opt("wish", "leicht", "Leicht", c.wish === "leicht") + opt("wish", "aus", "Aus", c.wish === "aus")}</div>
           <span>Jahrzehnte</span><div class="opts">${DECS.map(d => opt("dec", d, (d < 2000 ? d - 1900 : d) + "er", c.dec.includes(d))).join("")}</div>
-        </div><p class="quiet">${pl(pool().length, "Song", "Songs")} im Topf. ${wishes().length ? pl(wishes().length, "Schwerpunkt ist", "Schwerpunkte sind") + " gesetzt, Musik von dort läuft öfter." : ""} Je ein Punkt für Jahr, Interpret und Titel.</p></div></section></div></div>`;
+        </div><p class="quiet">${pl(pool().length, "Song", "Songs")} im Topf. ${wishes().length ? pl(wishes().length, "Schwerpunkt ist", "Schwerpunkte sind") + " gesetzt, Musik von dort läuft öfter." : ""} ${yearOnly() ? "Seltener gespielte Songs, geraten wird nur das Jahr. Ein Punkt pro Treffer." : "Je ein Punkt für Jahr, Interpret und Titel."}</p></div></section></div></div>`;
       nav = `<button class="btn def main" id="main">Spiel starten</button>`;
     } else if (S.phase === "play" || S.phase === "lock") {
       D.innerHTML = `<div class="cols play"><section class="win"><div class="bar">Player</div><div class="body">
         <div class="lcd screen"><div class="top"><span>Song ${S.idx + 1} von ${S.list.length}</span><span id="as"></span></div>
         <div class="time" id="time"></div><div class="spec" id="spec" aria-hidden="true">${"<i></i>".repeat(9)}</div>
-        <div class="bot"><span>Welches Jahr? Wer singt? Wie heißt der Song?</span></div></div>
+        <div class="bot"><span>${yearOnly() ? "Aus welchem Jahr ist der Song?" : "Welches Jahr? Wer singt? Wie heißt der Song?"}</span></div></div>
         <div class="seek" aria-hidden="true"><i id="seek"></i></div></div></section>
         <section class="win"><div class="bar" id="pt"></div><div class="body"><div class="list" id="pl"></div>
         <div class="side"><div class="qr">${QR}</div><p>Später dazukommen: einfach scannen.<br>Code ${S.room}</p></div></div></section></div>`;
@@ -3497,8 +3709,8 @@ function hostApp(saved){
       const cell = (id, k, v) => `<td><button class="g" data-id="${id}" data-f="${k}" aria-pressed="${!!(r[id] && r[id][k])}">${esc(v) || "leer"}</button></td>`;
       D.innerHTML = `<div class="final win" style="max-width:1500px"><div class="bar">Auflösung, Song ${S.idx + 1} von ${S.list.length}</div><div class="body">
         <div class="lcd sol"><div class="y">${s.y}</div><div><div class="t">${esc(s.t)}</div><div class="a">${esc(s.a)}</div>${by.length ? `<div class="w">Schwerpunkt von ${esc(by.join(" und "))}</div>` : ""}</div></div>
-        <div class="list"><table class="rows"><thead><tr><th>Name</th><th>Jahr</th><th>Interpret</th><th>Titel</th><th class="n">Runde</th><th class="n">Gesamt</th></tr></thead><tbody>
-        ${ranked().map(p => { const a = S.ans[p.id] || {}, x = r[p.id]; return `<tr><td>${esc(p.name)}</td>${cell(p.id, "y", a.y) + cell(p.id, "a", a.a) + cell(p.id, "t", a.t)}<td class="n">+${x ? x.y + x.a + x.t : 0}</td><td class="n">${p.s}</td></tr>`; }).join("")}
+        <div class="list"><table class="rows"><thead><tr><th>Name</th><th>Jahr</th>${yearOnly() ? "" : "<th>Interpret</th><th>Titel</th>"}<th class="n">Runde</th><th class="n">Gesamt</th></tr></thead><tbody>
+        ${ranked().map(p => { const a = S.ans[p.id] || {}, x = r[p.id]; return `<tr><td>${esc(p.name)}</td>${cell(p.id, "y", a.y) + (yearOnly() ? "" : cell(p.id, "a", a.a) + cell(p.id, "t", a.t))}<td class="n">+${x ? x.y + x.a + x.t : 0}</td><td class="n">${p.s}</td></tr>`; }).join("")}
         </tbody></table></div><p class="quiet">Falsch gewertet? Antwort antippen, dann wechselt sie zwischen richtig und falsch.</p></div></div>`;
       nav = `<button class="btn def main" id="main">${last ? "Endstand zeigen" : "Nächster Song"}</button><button class="btn" id="tog"></button>${last ? "" : `<button class="btn" id="fin">Spiel beenden</button>`}`;
     } else {
@@ -3553,8 +3765,9 @@ function hostApp(saved){
       const n = document.querySelector(`[data-id="${d.id}"][data-f="${d.f}"]`); n && n.focus(); push(); }
     else if (d.k) { const v = +d.v;
       if (d.k === "dec") c.dec = c.dec.includes(v) ? c.dec.filter(x => x !== v) : [...c.dec, v];
+      else if (d.k === "mode") { if (c.mode !== d.v) { c.mode = d.v; c.tol = d.v === "jahr" ? 2 : 0; } }   // unbekannte Songs: Jahr großzügiger werten
       else if (d.k === "wish") c.wish = d.v; else c[d.k] = v;
-      save(); draw(); }
+      save(); draw(); push(); }
   };
   document.onkeydown = e => { if (e.code === "Space" && !e.target.closest("button,input")) { e.preventDefault(); mainAct(); } };
 
@@ -3592,7 +3805,7 @@ function playerApp(room){
   function table(){ return `<div class="list"><table class="rows"><tbody>${st.p.map(p => `<tr class="${p[0] === me.id ? "me" : ""}"><td class="n">${p[3]}.</td><td>${esc(p[1])}</td><td class="n">${p[2]}</td></tr>`).join("")}</tbody></table></div>`; }
   function draw(){
     const m = mine(), D = $("desk");
-    const v = !me.name || me.edit ? "name" : !st || !m ? "wait" : st.ph === "lobby" ? "lobby" + (me.w || []) : st.ph === "play" ? "q" + st.rid + ans.done : st.ph === "lock" ? "lock"
+    const v = !me.name || me.edit ? "name" : !st || !m ? "wait" : st.ph === "lobby" ? "lobby" + st.yo + st.tol + (me.w || []) : st.ph === "play" ? "q" + st.rid + ans.done : st.ph === "lock" ? "lock"
       : st.ph === "reveal" ? "r" + st.rid + JSON.stringify(st.res[me.id] || 0) + m[2] + m[3] : "f" + st.p.map(p => p[2]).join();
     if (v !== view) {
       view = v;
@@ -3609,25 +3822,25 @@ function playerApp(room){
             if (y < YMIN || y > YMAX) { $("wh").innerHTML = `<b class="bad">Bitte ein Jahr von ${YMIN} bis ${YMAX} eintragen.</b>`; return $(id).focus(); } if (!w.includes(y)) w.push(y); }
           me.name = n; me.w = w; me.edit = false; save(); wake(); join(); draw(); };
       } else if (v === "wait") D.innerHTML = win("Verbinde", `<h2>Hallo ${esc(me.name)}, gleich geht es los.</h2><p id="wt">Ich suche das Spiel.</p>`);
-      else if (v.startsWith("lobby")) D.innerHTML = win("Du bist dabei", `<h2>Hallo ${esc(m[1])}!</h2><p>Der erste Song startet gleich. Trag Jahr, Interpret und Titel ein, jede richtige Antwort bringt einen Punkt.</p><p>Tippfehler sind egal.</p>
+      else if (v.startsWith("lobby")) D.innerHTML = win("Du bist dabei", `<h2>Hallo ${esc(m[1])}!</h2><p>Der erste Song startet gleich. ${st.yo ? "Die Songs sind weniger bekannt, dafür tippst du nur das Jahr." + (st.tol ? ` Bis ${pl(st.tol, "Jahr", "Jahre")} daneben zählt noch.` : " Es zählt nur das genaue Jahr.") : "Trag Jahr, Interpret und Titel ein, jede richtige Antwort bringt einen Punkt.</p><p>Tippfehler sind egal."}</p>
         <p>${(me.w || []).length ? "Dein Schwerpunkt: Musik um " + me.w.join(" und ") : "Du hast noch keinen Schwerpunkt."}</p><button class="btn" id="ed">${(me.w || []).length ? "Schwerpunkt ändern" : "Schwerpunkt setzen"}</button>`), $("ed").onclick = () => { me.edit = true; draw(); };
       else if (v[0] === "q") {
         const dis = ans.done ? "disabled" : "";
         D.innerHTML = win(`Song ${st.i} von ${st.n}`, `<div class="lcd mini"><span>${ans.done ? "Abgegeben" : "Hör genau hin"}</span><b id="cd"></b></div>
           <form id="af" style="display:grid;gap:14px" autocomplete="off">
-          <label>Jahr<input class="field" id="fy" inputmode="numeric" maxlength="4" enterkeyhint="next" ${dis}></label>
-          <label>Interpret<input class="field" id="fa" maxlength="80" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="next" ${dis}></label>
-          <label>Titel<input class="field" id="ft" maxlength="80" autocorrect="off" spellcheck="false" enterkeyhint="done" ${dis}></label>
+          <label>Jahr<input class="field" id="fy" inputmode="numeric" maxlength="4" enterkeyhint="${st.yo ? "done" : "next"}" ${dis}></label>
+          ${st.yo ? "" : `<label>Interpret<input class="field" id="fa" maxlength="80" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="next" ${dis}></label>
+          <label>Titel<input class="field" id="ft" maxlength="80" autocorrect="off" spellcheck="false" enterkeyhint="done" ${dis}></label>`}
           <button class="btn def big">${ans.done ? "Doch noch ändern" : "Fertig"}</button></form>`);
-        for (const k of ["y", "a", "t"]) { const f = $("f" + k); f.value = ans[k]; f.oninput = () => { ans[k] = f.value; changed(); }; 
-          f.onkeydown = e => { if (e.key === "Enter" && k !== "t") { e.preventDefault(); $(k === "y" ? "fa" : "ft").focus(); } }; }
+        for (const k of st.yo ? ["y"] : ["y", "a", "t"]) { const f = $("f" + k); f.value = ans[k]; f.oninput = () => { ans[k] = f.value; changed(); }; 
+          f.onkeydown = e => { if (e.key === "Enter" && k !== "t" && !st.yo) { e.preventDefault(); $(k === "y" ? "fa" : "ft").focus(); } }; }
         $("af").onsubmit = e => { e.preventDefault(); document.activeElement.blur(); ans.done = !ans.done; changed(true); draw(); };
       } else if (v === "lock") { D.innerHTML = win("Zeit ist um", `<h2>Antworten sind drin.</h2><p>Gleich kommt die Auflösung.</p>`); if (ans.rid === st.rid && ans.rev) sendAns(); }
       else if (v[0] === "r") {
         const r = st.res[me.id] || {}, n = (r.y || 0) + (r.a || 0) + (r.t || 0), g = ans.rid === st.rid ? ans : {};
         const line = (k, sol, mine) => `<div class="res ${r[k] ? "y" : ""}"><span>${esc(sol)}${!r[k] && mine ? `<br><small>Du: ${esc(mine)}</small>` : ""}</span><span>${r[k] ? "+1" : "0"}</span></div>`;
         D.innerHTML = win("Auflösung", `<div class="lcd pts"><b>+${+n}</b>${pl(m[2], "Punkt", "Punkte")}, Platz ${m[3]}</div>
-          ${line("y", st.sol[0], g.y) + line("a", st.sol[1], g.a) + line("t", st.sol[2], g.t)}`);
+          ${line("y", st.sol[0], g.y) + (st.yo ? `<p>${esc(st.sol[1])}: ${esc(st.sol[2])}</p>` : line("a", st.sol[1], g.a) + line("t", st.sol[2], g.t))}`);
       } else D.innerHTML = win("Endstand", `<div class="lcd pts"><b>${m[3]}.</b>Platz mit ${pl(m[2], "Punkt", "Punkten")}</div>${table()}`);
       D.scrollTop = 0;
       $("nav").innerHTML = `<span>${m ? esc(m[1]) : "Raum " + room}</span><div class="tray" id="tray">${tray()}</div>`;
